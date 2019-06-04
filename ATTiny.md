@@ -16,5 +16,7 @@ https://learn.sparkfun.com/tutorials/how-to-install-an-attiny-bootloader-with-vi
 
 http://www.linuxandubuntu.com/home/setting-up-avr-gcc-toolchain-and-avrdude-to-program-an-avr-development-board-in-ubuntu
 
-### USB
-https://arduino.stackexchange.com/questions/38220/understanding-schematics-resistors-attached-to-attiny85-pins-v-usb
+### Digipark
+
+https://digistump.com/wiki/digispark
+https://digistump.com/wiki/digispark/quickref
