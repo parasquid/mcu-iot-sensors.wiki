@@ -1,0 +1,1 @@
+http://vusb.wikidot.com/hardware
