@@ -12,4 +12,6 @@ https://learn.sparkfun.com/tutorials/tiny-avr-programmer-hookup-guide/attiny85-u
 
 https://github.com/micronucleus/micronucleus
 
+https://learn.sparkfun.com/tutorials/how-to-install-an-attiny-bootloader-with-virtual-usb
+
 http://www.linuxandubuntu.com/home/setting-up-avr-gcc-toolchain-and-avrdude-to-program-an-avr-development-board-in-ubuntu
