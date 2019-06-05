@@ -1,6 +1,6 @@
 https://arduino.stackexchange.com/questions/38220/understanding-schematics-resistors-attached-to-attiny85-pins-v-usb
 
-https://user-images.githubusercontent.com/185592/58929898-b5b12480-878b-11e9-826c-0a17609fe75d.png
+![](https://user-images.githubusercontent.com/185592/58929898-b5b12480-878b-11e9-826c-0a17609fe75d.png)
 
 http://vusb.wikidot.com/hardware
 
