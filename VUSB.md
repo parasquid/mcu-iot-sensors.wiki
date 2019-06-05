@@ -13,3 +13,5 @@ https://www.beyondlogic.org/usbnutshell/usb2.shtml
 https://www.circuitlab.com/editor/#?id=zzy443
 
 http://tuxgraphics.org/electronics/200810/avr-usb-slideshow-presenter.shtml
+
+https://rayshobby.net/wordpress/hid-class-usb-serial-communication-for-avrs-using-v-usb/
