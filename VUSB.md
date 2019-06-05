@@ -7,3 +7,5 @@ https://www.insidegadgets.com/2011/05/08/playing-around-with-v-usb-for-avr/
 http://vusb.wikidot.com/hardware
 
 https://codeandlife.com/2012/01/22/avr-attiny-usb-tutorial-part-1/
+
+https://www.beyondlogic.org/usbnutshell/usb2.shtml
