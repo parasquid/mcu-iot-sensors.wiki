@@ -11,3 +11,5 @@ https://codeandlife.com/2012/01/22/avr-attiny-usb-tutorial-part-1/
 https://www.beyondlogic.org/usbnutshell/usb2.shtml
 
 https://www.circuitlab.com/editor/#?id=zzy443
+
+http://tuxgraphics.org/electronics/200810/avr-usb-slideshow-presenter.shtml
