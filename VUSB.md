@@ -9,3 +9,5 @@ http://vusb.wikidot.com/hardware
 https://codeandlife.com/2012/01/22/avr-attiny-usb-tutorial-part-1/
 
 https://www.beyondlogic.org/usbnutshell/usb2.shtml
+
+https://www.circuitlab.com/editor/#?id=zzy443
