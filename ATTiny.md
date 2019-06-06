@@ -20,3 +20,8 @@ http://www.linuxandubuntu.com/home/setting-up-avr-gcc-toolchain-and-avrdude-to-p
 
 https://digistump.com/wiki/digispark
 https://digistump.com/wiki/digispark/quickref
+
+## CuteDuino
+
+http://www.cytron.io/p-cuteduino?tracking=5bfa473e7cc2d&src=github
+http://www.cytron.io/p-cuteduino-starter-kit?tracking=5bfa473e7cc2d&src=github
