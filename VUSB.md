@@ -17,3 +17,7 @@ http://tuxgraphics.org/electronics/200810/avr-usb-slideshow-presenter.shtml
 https://rayshobby.net/wordpress/hid-class-usb-serial-communication-for-avrs-using-v-usb/
 
 https://www.instructables.com/id/ATtiny-V-USB-Project-Board/
+
+## USB as HID
+
+http://www.freebsddiary.org/APC/usb_hid_usages.php
