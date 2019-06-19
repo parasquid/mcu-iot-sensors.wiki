@@ -21,7 +21,7 @@ SCK -> 18
 ```
 
 ### I2C
-`SDA` and `SCL` are the same as the Arduino UNO R3 but they are not present where they are as `A4` and `A5` on the UNO. 
+`SDA` and `SCL` are the same as the Arduino UNO R3 but they are not present where they are as `A4` and `A5` on the UNO. Unfortunately, on this board the `SENSOR_VP/36` and `SENSOR_VN/39` pins are where `A4` and `A5` should be, and these pins are input only so they can't be used for I2C communications.
 ```
 SDA -> 21
 SCL -> 22
