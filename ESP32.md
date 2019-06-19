@@ -9,7 +9,7 @@ https://docs.espressif.com/projects/esp-idf/en/latest/get-started/linux-setup.ht
 
 ## ESPduino-32
 
-This is an ESP-32 on an arduino-uno like board. Some shields are compatible, but others (especially shields that are not R3 compliant and thus doesn't use the standard SCL and SDA headers above the AREF) are not compatible.
+This is an ESP-32 on an Arduino UNO like board. Some shields are compatible, but others (especially shields that are not R3 compliant and thus doesn't use the standard SCL and SDA headers above the AREF) are not compatible.
 
 https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESPduino-32
 https://github.com/SmartArduino/ESPboard/blob/master/ESPduino-32s.pdf
