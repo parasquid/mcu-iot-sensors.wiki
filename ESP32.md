@@ -7,17 +7,35 @@ https://m5stack.com/
 https://docs.espressif.com/projects/esp-idf/en/latest/get-started/index.html
 https://docs.espressif.com/projects/esp-idf/en/latest/get-started/linux-setup.html
 
-## ESP-duino-32
+## ESPduino-32
 
 This is an ESP-32 on an arduino-uno like board. Some shields are compatible, but others (especially shields that are not R3 compliant and thus doesn't use the standard SCL and SDA headers above the AREF) are not compatible. 
 
 ### SPI
+`MOSI` `MISO` and `SCK` are the same as the Arduino UNO. `SS` in on pin 5.
 ```
 SS -> 5
+MOSI -> 23
+MISO -> 19
+SCK -> 18
 ```
 
 ### I2C
+`SDA` and `SCL` are the same as the Arduino UNO R3 but they are not present where they are as `A4` and `A5` on the UNO. 
 ```
 SDA -> 21
 SCL -> 22
+```
+
+### UART
+These are the same as the Arduino UNO.
+```
+TX0 -> 1
+RX0 -> 3
+```
+
+### Others
+Arduinos usually have the builtin led at pin 13; ESP32 usually have them on pin 2.
+```
+LED_BUILTIN -> 2
 ```
