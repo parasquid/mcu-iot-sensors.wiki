@@ -16,7 +16,7 @@ make clean && BOARD=ESP32 make
 esptool.py    \
 --chip esp32                                \
 --port /dev/ttyUSB0                         \
---baud 921600                               \
+--baud 460800                               \
 --after hard_reset write_flash              \
 -z                                          \
 --flash_mode dio                            \
