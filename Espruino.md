@@ -25,5 +25,5 @@ esptool.py    \
 --flash_size detect                         \
 0x1000 bootloader.bin                       \
 0x8000 partitions_espruino.bin              \
-0x10000 espruino_esp32.bin
+0x10000 espruino_2v03.32_esp32.bin
 ```
