@@ -107,9 +107,7 @@ const onPageRequest = (req, res) => {
       req.method == "POST" &&
       req.headers["Content-Type"] == "application/x-www-form-urlencoded"
     )
-      handlePOST(req, function() {
-        sendPage(res);
-      });
+      handlePOST(req, () => sendPage(res));
     else sendPage(res);
   } else {
     // Page not found - return 404
