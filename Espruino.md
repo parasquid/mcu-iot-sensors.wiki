@@ -36,7 +36,7 @@ esptool.py                                  \
 ## Blinky
 
 ``` javascript
-const LED1 = 2;
+let LED1 = 2;
 let on = 0;
 
 const toggle = () => {
