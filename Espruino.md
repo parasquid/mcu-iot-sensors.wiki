@@ -47,7 +47,7 @@ const toggle = () => {
 setInterval(toggle, 1000);
 ```
 
-## Serving webpages
+## Serving Webpages and Handling Forms
 
 Adapted from https://www.espruino.com/Posting+Forms
 
@@ -58,6 +58,7 @@ let LED2 = 4;
 const WIFI_NAME = ssid;
 const WIFI_KEY = password;
 let wifi;
+
 // The last data that was POSTed to us
 let postData = {};
 
@@ -65,13 +66,15 @@ let postData = {};
 const sendPage = res => {
   // We're using ES6 Template Literals here to make the HTML easy to read.
   const d = `
+<!doctype html>
 <html>
  <head>
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
  </head>
  <body>
   <form action="#" method="post">
-    <label for="mytext">Some text to send:</label>
+   <div class="form-group"> 
+   <label for="mytext">Some text to send:</label>
     <input type="text" id="mytext" name="mytext" value="Testing"/><br/>
     <label for="led1">LED1 (blue):</label>
     <input type="checkbox" id="led1" name="led1" value="1" ${
@@ -81,7 +84,8 @@ const sendPage = res => {
     <input type="checkbox" id="led2" name="led2" value="1" ${
       postData.led2 ? "checked" : ""
     }><br/>
-    <button>Submit</button>
+    <button class="btn btn-primary">Submit</button>
+    </div>
   </form>
  </body>
 </html>`;
