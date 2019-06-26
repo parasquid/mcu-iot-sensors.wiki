@@ -46,3 +46,119 @@ const toggle = () => {
 
 setInterval(toggle, 1000);
 ```
+
+## Serving webpages
+
+Adapted from https://www.espruino.com/Posting+Forms
+
+```
+let LED1 = 2;
+let LED2 = 4;
+
+const WIFI_NAME = ssid;
+const WIFI_KEY = password;
+let wifi;
+// The last data that was POSTed to us
+let postData = {};
+
+// This serves up the webpage itself
+const sendPage = res => {
+  // We're using ES6 Template Literals here to make the HTML easy to read.
+  const d = `
+<html>
+ <head>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+ </head>
+ <body>
+  <form action="#" method="post">
+    <label for="mytext">Some text to send:</label>
+    <input type="text" id="mytext" name="mytext" value="Testing"/><br/>
+    <label for="led1">LED1 (blue):</label>
+    <input type="checkbox" id="led1" name="led1" value="1" ${
+      postData.led1 ? "checked" : ""
+    }><br/>
+    <label for="led2">LED2 (red):</label>
+    <input type="checkbox" id="led2" name="led2" value="1" ${
+      postData.led2 ? "checked" : ""
+    }><br/>
+    <button>Submit</button>
+  </form>
+ </body>
+</html>`;
+  res.writeHead(200, {
+    "Content-Type": "text/html",
+    "Content-Length": d.length
+  });
+  res.end(d);
+};
+
+// This handles the HTTP request itself and serves up the webpage or a
+// 404 not found page
+const onPageRequest = (req, res) => {
+  const a = url.parse(req.url, true);
+  if (a.pathname == "/") {
+    // handle the '/' (root) page...
+    // If we had a POST, handle the data we're being given
+    if (
+      req.method == "POST" &&
+      req.headers["Content-Type"] == "application/x-www-form-urlencoded"
+    )
+      handlePOST(req, function() {
+        sendPage(res);
+      });
+    else sendPage(res);
+  } else {
+    // Page not found - return 404
+    res.writeHead(404, { "Content-Type": "text/plain" });
+    res.end("404: Page " + a.pathname + " not found");
+  }
+};
+
+// This handles any received data from the POST request
+const handlePOST = (req, callback) => {
+  let data = "";
+  req.on("data", d => {
+    data += d;
+  });
+  req.on("end", () => {
+    // All data received from the client, so handle the url encoded data we got
+    // If we used 'close' then the HTTP request would have been closed and we
+    // would be unable to send the result page.
+    postData = {};
+    data.split("&").forEach(el => {
+      const els = el.split("=");
+      postData[els[0]] = decodeURIComponent(els[1]);
+    });
+    // finally our data is in postData
+    console.log(postData);
+    // do stuff with it!
+    console.log("We got sent the text ", postData.mytext);
+    digitalWrite(LED1, postData.led1);
+    digitalWrite(LED2, postData.led2);
+    // call our callback (to send the HTML result)
+    callback();
+  });
+};
+
+// This is called when we have an internet connection
+const onConnected = () => {
+  console.log("Connected!");
+  wifi.getIP((err, ip) => {
+    console.log("Connect to http://" + ip.ip);
+    require("http")
+      .createServer(onPageRequest)
+      .listen(80);
+  });
+};
+
+const onInit = () => {
+  wifi = require("Wifi");
+  wifi.connect(WIFI_NAME, { password: WIFI_KEY }, err => {
+    if (err) {
+      console.log("Connection error: " + err);
+      return;
+    }
+    onConnected();
+  });
+};
+```
