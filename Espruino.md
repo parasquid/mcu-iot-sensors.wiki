@@ -51,7 +51,7 @@ setInterval(toggle, 1000);
 
 Adapted from https://www.espruino.com/Posting+Forms
 
-```
+``` javascript
 let LED1 = 2;
 let LED2 = 4;
 
