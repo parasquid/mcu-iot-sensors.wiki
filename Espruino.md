@@ -164,3 +164,37 @@ const onInit = () => {
   });
 };
 ```
+
+## MQTT
+
+``` javascript
+const LED1 = 2;
+
+let mqtt = require("tinyMQTT").create("192.168.10.237");
+
+mqtt.on("connected", () => {
+    mqtt.subscribe("espruino/led");
+});
+
+mqtt.on("message", (msg) => {
+    console.log(msg.topic);
+    console.log(msg.message);
+    if(msg.message === "1") {
+      digitalWrite(LED1, 1);
+    }
+
+    if(msg.message === "0") {
+      digitalWrite(LED1, 0);
+    }
+
+});
+
+mqtt.on("disconnected", () => {
+    console.log("disconnected");
+});
+
+const wifi = require("Wifi");
+wifi.connect(ssid, {password:password}, () => {
+    mqtt.connect();
+});
+```
