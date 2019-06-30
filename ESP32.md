@@ -40,7 +40,7 @@ RX0 -> 3
 ```
 
 ### Others
-Arduinos usually have the builtin led at pin 13; ESP32 usually have them on pin 2.
+Arduinos usually have the builtin led at pin 13; ESP32-duino has it on pin 2.
 ```
 LED_BUILTIN -> 2
 ```
