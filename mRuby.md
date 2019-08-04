@@ -1,6 +1,7 @@
 ``` ruby
 class Blinky
   include ESP32::GPIO
+  include ESP32::System
 
   def initialize
     @led = GPIO_NUM_2
@@ -10,9 +11,9 @@ class Blinky
   def run
     loop {
       digitalWrite(@led, HIGH)
-      ESP32::System.delay(1000)
+      delay(1000)
       digitalWrite(@led, LOW)
-      ESP32::System.delay(1000)
+      delay(1000)
     }
   end
 end
