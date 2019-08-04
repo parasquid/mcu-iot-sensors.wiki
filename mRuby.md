@@ -1,11 +1,21 @@
 ``` ruby
-led = ESP32::GPIO::GPIO_NUM_4
-ESP32::GPIO.pinMode(led, ESP32::GPIO::OUTPUT)
+class Blinky
+  include ESP32::GPIO
 
-loop {
-  ESP32::GPIO.digitalWrite(led, ESP32::GPIO::HIGH)
-  ESP32::System.delay(1000)
-  ESP32::GPIO.digitalWrite(led, ESP32::GPIO::LOW)
-  ESP32::System.delay(1000)
-}
+  def initialize
+    @led = GPIO_NUM_2
+    pinMode(@led, OUTPUT)
+  end
+
+  def run
+    loop {
+      digitalWrite(@led, HIGH)
+      ESP32::System.delay(1000)
+      digitalWrite(@led, LOW)
+      ESP32::System.delay(1000)
+    }
+  end
+end
+
+Blinky.new.run
 ```
