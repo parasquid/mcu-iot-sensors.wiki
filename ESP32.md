@@ -44,3 +44,11 @@ Arduinos usually have the builtin led at pin 13; ESP32-duino has it on pin 2.
 ```
 #define LED_BUILTIN 2
 ```
+
+#### Arduino Pin Mappings
+* `8  -> 12`
+* `9  -> 13`
+* `10 ->  5`
+` `11 -> 23
+* `12 -> 19`
+* `13 -> 18`
