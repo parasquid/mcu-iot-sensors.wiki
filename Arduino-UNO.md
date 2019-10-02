@@ -16,4 +16,27 @@ https://wiki.keyestudio.com/Ks0183_keyestudio_Multi-purpose_Shield_V1
 It is multi-purpose and we offer code libraries of all modules that have been tested. You can use them directly.
 There are extension ports on the shield to help you to complete other experiments.
 
-![](https://wiki.keyestudio.com/images/9/98/Ks0183_pinout.jpg)
+![pinout diagram](https://wiki.keyestudio.com/images/9/98/Ks0183_pinout.jpg)
+
+#### Arduino to ESPduino-32 Pin Mapping
+
+| Arduino | ESPduino-32 | Multifunction Shield |
+|:-------:|:-----------:|----------------------|
+|   D02   |      26     | SW1                  |
+|   D03   |      25     | SW2                  |
+|   D04   |      17     | DHT11                |
+|   D05   |      16     | Buzzer               |
+|   D06   |      27     | IR Receiver          |
+|   D07   |      14     | Header               |
+|   D08   |      12     | Header               |
+|   D09   |      13     | RGB Red              |
+|   D10   |      05     | RGB Blue             |
+|   D11   |      23     | RGB Green            |
+|   D12   |      19     | LED Red              |
+|   D13   |      18     | LED Blue             |
+|    A0   |      02     | Potentiometer        |
+|    A1   |      04     | LDR                  |
+|    A2   |      35     | LM35                 |
+|    A3   |      34     | Header               |
+|    A4   |      36     | SDA                  |
+|    A5   |      39     | SCL                  |

@@ -91,7 +91,7 @@ const sendPage = res => {
  </head>
  <body>
   <form action="#" method="post">
-   <div class="form-group"> 
+   <div class="form-group">
    <label for="mytext">Some text to send:</label>
     <input type="text" id="mytext" name="mytext" value="Testing"/><br/>
     <label for="led1">LED1 (blue):</label>
