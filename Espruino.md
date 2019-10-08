@@ -73,8 +73,8 @@ Adapted from https://www.espruino.com/Posting+Forms
 let LED1 = 2;
 let LED2 = 4;
 
-const WIFI_NAME = ssid;
-const WIFI_KEY = password;
+const WIFI_NAME = "ssid";
+const WIFI_KEY = "password";
 let wifi;
 
 // The last data that was POSTed to us
@@ -181,6 +181,7 @@ const onInit = () => {
     onConnected();
   });
 };
+
 ```
 
 ## MQTT
@@ -188,7 +189,11 @@ const onInit = () => {
 ``` javascript
 const LED1 = 2;
 
-let mqtt = require("tinyMQTT").create("192.168.10.237");
+const ssid = "ssid";
+const password = "password"
+const mqtt_server = "ipAddress"
+
+let mqtt = require("tinyMQTT").create(mqtt_server);
 
 mqtt.on("connected", () => {
     mqtt.subscribe("espruino/led");
@@ -212,7 +217,8 @@ mqtt.on("disconnected", () => {
 });
 
 const wifi = require("Wifi");
-wifi.connect(ssid, {password:password}, () => {
+wifi.connect(ssid, {password: password}, () => {
     mqtt.connect();
 });
+
 ```
