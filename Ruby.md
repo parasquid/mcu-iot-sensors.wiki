@@ -4,6 +4,8 @@
 
 ## Examples
 
+These examples were mostly inspired and modified from https://github.com/nak1114/ruby-extension-pigpio/tree/master/example
+
 ### blinky
 
 ``` ruby
