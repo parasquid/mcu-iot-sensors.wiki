@@ -20,6 +20,7 @@ led = pi.gpio(17)
 led.mode = PI_OUTPUT
 led.pud = PI_PUD_OFF
 
+# make sure we exit gracefully on ctrl-c
 trap "SIGINT" do
   puts "Exiting"
   led.write 0
