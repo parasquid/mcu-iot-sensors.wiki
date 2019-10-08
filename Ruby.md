@@ -4,7 +4,7 @@
 
 ## Examples
 
-```
+``` ruby
 require "pigpio"
 include Pigpio::Constant
 
