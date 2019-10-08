@@ -61,7 +61,7 @@ button.mode = PI_INPUT
 button.pud = PI_PUD_UP
 button.glitch_filter(30)
 
-cb=button.callback(EITHER_EDGE) { |tick, level|
+cb = button.callback(EITHER_EDGE) { |tick, level|
   puts level
   led.write level
   counter += 1
