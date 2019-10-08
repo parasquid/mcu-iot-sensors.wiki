@@ -1,6 +1,7 @@
 # pigpiod
 
 * https://github.com/nak1114/ruby-extension-pigpio
+* http://abyz.me.uk/rpi/pigpio/
 
 ## Examples
 
