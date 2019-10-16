@@ -40,3 +40,16 @@ There are extension ports on the shield to help you to complete other experiment
 |    A3   |      34     | Header               |
 |    A4   |      36     | SDA                  |
 |    A5   |      39     | SCL                  |
+
+### Arduino + ESP8266 in one
+
+![](https://user-images.githubusercontent.com/185592/66883567-f6a22b00-f000-11e9-8733-b97ea43c098f.jpg)
+
+Similar to the Arduino Wifi Rev 1 https://www.arduino.cc/en/Guide/ArduinoUnoWiFi
+
+* https://robotdyn.com/uno-wifi-r3-atmega328p-esp8266-32mb-flash-usb-ttl-ch340g-micro-usb.html
+* https://github.com/parasquid/mcu-iot-sensors/files/3732217/Schematic.0G-00005215.UNO%2BWiFi-R3-AT328-ESP8266-CH340G.pdf
+
+Initially it would seem that the Arduino portion cannot be flashed, even with the correct dip switch settings. However I've found out that the serial connection couldn't handle the default 115200 bps speed that the Arduino IDE uses to upload sketches to device with an Arduino/Genuino Uno bootloader.
+
+What you can do is to flash the Arduino Pro mini bootloader onto the device using the ICSP headers, then in the Arduino IDE use the Arduino Pro mini device as the target; the IDE will then use a slower 57600 bps serial connection and uploading sketches will be successful.
