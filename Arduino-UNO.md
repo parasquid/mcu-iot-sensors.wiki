@@ -52,6 +52,8 @@ Also see https://github.com/arduino-libraries/UnoWiFi-FirmwareUpdater-Plugin or 
 * sales page: https://robotdyn.com/uno-wifi-r3-atmega328p-esp8266-32mb-flash-usb-ttl-ch340g-micro-usb.html
 * schematics: https://github.com/parasquid/mcu-iot-sensors/files/3732217/Schematic.0G-00005215.UNO%2BWiFi-R3-AT328-ESP8266-CH340G.pdf
 
-Initially it would seem that the Arduino portion cannot be flashed, even with the correct dip switch settings. However I've found out that the serial connection couldn't handle the default 115200 bps speed that the Arduino IDE uses to upload sketches to device with an Arduino/Genuino Uno bootloader.
+Initially it would seem that the Arduino portion cannot be flashed, even with the correct dip switch settings. You can still flash the Arduino via the ICSP though.
 
-What you can do is to flash the Arduino Pro mini bootloader onto the device using the ICSP headers, then in the Arduino IDE use the Arduino Pro mini device as the target; the IDE will then use a slower 57600 bps serial connection and uploading sketches will be successful.
+There's a short tutorial on how to flash the device on youtube: https://www.youtube.com/watch?v=CpN0QNfF4Og
+
+I haven't been fully able to get the timing correct, but just pressing reset over and over until it flashes seems to work.
