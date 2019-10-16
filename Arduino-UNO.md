@@ -47,6 +47,8 @@ There are extension ports on the shield to help you to complete other experiment
 
 Similar to the Arduino Wifi Rev 1 https://www.arduino.cc/en/Guide/ArduinoUnoWiFi
 
+Also see https://github.com/arduino-libraries/UnoWiFi-FirmwareUpdater-Plugin for a possible way to update the ESP8266 portion and work with the Arduino through OTA programming.
+
 * sales page: https://robotdyn.com/uno-wifi-r3-atmega328p-esp8266-32mb-flash-usb-ttl-ch340g-micro-usb.html
 * schematics: https://github.com/parasquid/mcu-iot-sensors/files/3732217/Schematic.0G-00005215.UNO%2BWiFi-R3-AT328-ESP8266-CH340G.pdf
 
