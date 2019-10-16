@@ -47,8 +47,8 @@ There are extension ports on the shield to help you to complete other experiment
 
 Similar to the Arduino Wifi Rev 1 https://www.arduino.cc/en/Guide/ArduinoUnoWiFi
 
-* https://robotdyn.com/uno-wifi-r3-atmega328p-esp8266-32mb-flash-usb-ttl-ch340g-micro-usb.html
-* https://github.com/parasquid/mcu-iot-sensors/files/3732217/Schematic.0G-00005215.UNO%2BWiFi-R3-AT328-ESP8266-CH340G.pdf
+* sales page: https://robotdyn.com/uno-wifi-r3-atmega328p-esp8266-32mb-flash-usb-ttl-ch340g-micro-usb.html
+* schematics: https://github.com/parasquid/mcu-iot-sensors/files/3732217/Schematic.0G-00005215.UNO%2BWiFi-R3-AT328-ESP8266-CH340G.pdf
 
 Initially it would seem that the Arduino portion cannot be flashed, even with the correct dip switch settings. However I've found out that the serial connection couldn't handle the default 115200 bps speed that the Arduino IDE uses to upload sketches to device with an Arduino/Genuino Uno bootloader.
 
