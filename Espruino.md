@@ -6,9 +6,8 @@
 espruino -p /dev/ttyUSB0 \
     -w index.js \
     --config SAVE_ON_SEND=1 \
-    --config SERIAL_THROTTLE_SEND=true \
+    --config SERIAL_THROTTLE_SEND=1 \
     --config BAUD_RATE=115200 \
-    --config SERIAL_THROTTLE_Se \
 ```
 
 I would normally save the above into a small script like `watch.sh` and include that in the project folder.
