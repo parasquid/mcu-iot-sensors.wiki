@@ -4,14 +4,22 @@
 
 ``` bash
 espruino -p /dev/ttyUSB0 \
-    -w index.js\
-    --config SAVE_ON_SEND=1
-    --config SERIAL_THROTTLE_SEND=true
-    --config BAUD_RATE=115200
-    --config SERIAL_THROTTLE_Se
+    -w index.js \
+    --config SAVE_ON_SEND=1 \
+    --config SERIAL_THROTTLE_SEND=true \
+    --config BAUD_RATE=115200 \
+    --config SERIAL_THROTTLE_Se \
 ```
 
 I would normally save the above into a small script like `watch.sh` and include that in the project folder.
+
+***
+
+``` bash
+espruino --listconfigs
+```
+
+This will list all configuration options; the ones above are what I use the most.
 
 # ESP32
 https://www.espruino.com/ESP32
