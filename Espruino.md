@@ -1,6 +1,6 @@
 # Development
 
-## Watching the filesystem for changes and reuploading as necessary:
+### Watching the filesystem for changes and reuploading as necessary:
 
 ``` bash
 espruino -p /dev/ttyUSB0 \
