@@ -57,3 +57,7 @@ Initially it would seem that the Arduino portion cannot be flashed, even with th
 There's a short tutorial on how to flash the device on youtube: https://www.youtube.com/watch?v=CpN0QNfF4Og
 
 I haven't been fully able to get the timing correct, but just pressing reset over and over until it flashes seems to work.
+
+## Software Serial
+
+https://www.pjrc.com/teensy/td_libs_AltSoftSerial.html
