@@ -45,6 +45,8 @@ There are extension ports on the shield to help you to complete other experiment
 
 ### Arduino + ESP8266 in one
 
+Get it from AliExpress https://psqd.pw/arduino-esp8266
+
 ![](https://user-images.githubusercontent.com/185592/66883567-f6a22b00-f000-11e9-8733-b97ea43c098f.jpg)
 
 Similar to the Arduino Wifi Rev 1 https://www.arduino.cc/en/Guide/ArduinoUnoWiFi
@@ -58,9 +60,9 @@ Also see https://github.com/arduino-libraries/UnoWiFi-FirmwareUpdater-Plugin or 
 
 There seems to be a clone of the RobotDyn version floating around, which is looks mostly the same but doesn't seem to properly connect the DTR signal of the serial chip to the ATMEGA328P's reset pin.
 
-The cloned version would be unable to flash the Arduino portion of the board, even with the correct dip switch settings. You can still flash the Arduino via the ICSP though.
+The cloned version would be unable to flash the Arduino portion of the board, even with the correct dip switch settings. You can still flash the Arduino via the ICSP though. Make sure you buy from the original robotdyn store; I bought mine from aliexpress https://psqd.pw/arduino-esp8266
 
-There's a short tutorial on how to flash the device on youtube: https://www.youtube.com/watch?v=CpN0QNfF4Og
+There's a short tutorial on how to flash the (clone) device on youtube: https://www.youtube.com/watch?v=CpN0QNfF4Og which requires you to press the reset button just before uploading (simulating the USB to Serial momentarily pulling DTR to low).
 
 I haven't been fully able to get the timing correct, but just pressing reset over and over until it flashes seems to work.
 
