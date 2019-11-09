@@ -70,7 +70,7 @@ Here are some pictures of the difference between the original RobotDyn board (wh
 
 ![RobotDyn on the left, clone on the right](https://user-images.githubusercontent.com/185592/68522661-b88ae500-02e8-11ea-9d80-eef9289c7649.jpg)
 
-The clone board has no markings, unlike the RoboDyn board 
+The clone board has no markings, unlike the RobotDyn board 
 
 ![RobotDyn on the left, clone on the right](https://user-images.githubusercontent.com/185592/68522663-b9237b80-02e8-11ea-83c2-e4613b8b3032.jpg)
 
