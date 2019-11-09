@@ -54,11 +54,27 @@ Also see https://github.com/arduino-libraries/UnoWiFi-FirmwareUpdater-Plugin or 
 * sales page: https://robotdyn.com/uno-wifi-r3-atmega328p-esp8266-32mb-flash-usb-ttl-ch340g-micro-usb.html
 * schematics: https://github.com/parasquid/mcu-iot-sensors/files/3732217/Schematic.0G-00005215.UNO%2BWiFi-R3-AT328-ESP8266-CH340G.pdf
 
-Initially it would seem that the Arduino portion cannot be flashed, even with the correct dip switch settings. You can still flash the Arduino via the ICSP though.
+### IMPORTANT NOTE!
+
+There seems to be a clone of the RobotDyn version floating around, which is looks mostly the same but doesn't seem to properly connect the DTR signal of the serial chip to the ATMEGA328P's reset pin.
+
+The cloned version would be unable to flash the Arduino portion of the board, even with the correct dip switch settings. You can still flash the Arduino via the ICSP though.
 
 There's a short tutorial on how to flash the device on youtube: https://www.youtube.com/watch?v=CpN0QNfF4Og
 
 I haven't been fully able to get the timing correct, but just pressing reset over and over until it flashes seems to work.
+
+Here are some pictures of the difference between the original RobotDyn board (which there are no problems with flashing Arduino) and the clone (the RobotDyn is on the left, and the clone is on the right):
+
+![RobotDyn on the left, clone on the right](https://user-images.githubusercontent.com/185592/68522661-b88ae500-02e8-11ea-9d80-eef9289c7649.jpg)
+
+The clone board has no markings, unlike the RoboDyn board 
+
+![RobotDyn on the left, clone on the right](https://user-images.githubusercontent.com/185592/68522663-b9237b80-02e8-11ea-83c2-e4613b8b3032.jpg)
+
+They look almost exactly the same on the front side
+
+![RobotDyn on the left, clone on the right](https://user-images.githubusercontent.com/185592/68522664-b9237b80-02e8-11ea-9945-e0f3f43f26c3.jpg)
 
 ## Software Serial
 
