@@ -1,3 +1,5 @@
+https://en.wikipedia.org/wiki/STM32#Part_number_decoding
+
 ### STM32F103RCT6
 
 https://stm32-base.org/boards/STM32F103RET6-Generic-Board
