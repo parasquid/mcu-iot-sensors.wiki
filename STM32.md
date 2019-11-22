@@ -9,3 +9,7 @@ The original Espruino's firmware (see https://www.espruino.com/Original) can be 
 ### STM32F103C8T6
 
 https://stm32-base.org/boards/STM32F103C8T6-Black-Board
+
+https://stm32-base.org/boards/STM32F103C8T6-Blue-Pill
+
+![Bluepill pinout](https://user-images.githubusercontent.com/185592/69436440-51574100-0d7c-11ea-80e6-66be784488e1.gif)
