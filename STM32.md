@@ -14,4 +14,4 @@ https://medium.com/swlh/super-blue-pill-like-stm32-blue-pill-but-better-6d341d93
 
 https://stm32-base.org/boards/STM32F103C8T6-Blue-Pill
 
-![Bluepill pinout](https://user-images.githubusercontent.com/185592/69436440-51574100-0d7c-11ea-80e6-66be784488e1.gif)
+![Bluepill pinout](https://user-images.githubusercontent.com/185592/69473769-265c0400-0df3-11ea-8af6-c8b7f2d11a4e.png)
