@@ -14,4 +14,6 @@ https://medium.com/swlh/super-blue-pill-like-stm32-blue-pill-but-better-6d341d93
 
 https://stm32-base.org/boards/STM32F103C8T6-Blue-Pill
 
+The board can also be programmed via TinyGo https://tinygo.org/microcontrollers/bluepill/
+
 ![Bluepill pinout](https://user-images.githubusercontent.com/185592/69473769-265c0400-0df3-11ea-8af6-c8b7f2d11a4e.png)
