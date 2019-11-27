@@ -9,6 +9,8 @@ sudo pigpiod
 
 https://github.com/nak1114/ruby-extension-pigpio
 
+https://github.com/parasquid/mcu-iot-sensors/wiki/Ruby#pigpiod
+
 (you need ruby-dev)
 
 custom hat to arduino shield form factor
