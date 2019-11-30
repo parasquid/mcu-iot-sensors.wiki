@@ -14,3 +14,7 @@ http://www.ebyte.com/en/product-view-news.aspx?id=243
 
 * https://medium.com/@ly.lee/coding-nrf52-with-rust-and-apache-mynewt-on-visual-studio-code-9521bcba6004#1285
 * See also https://github.com/lupyuen/stm32bluepill-mynewt-sensor/blob/nrf52/scripts/nrf52/swd-pi.ocd
+
+### Flashing with ST-LinkV2
+
+* https://stlinkv2-nina-b112.blogspot.com/2019/07/programando-nina-b112-com-st-link-v2-o.html?m=1
