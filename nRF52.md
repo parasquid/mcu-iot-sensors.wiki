@@ -18,3 +18,7 @@ http://www.ebyte.com/en/product-view-news.aspx?id=243
 ### Flashing with ST-LinkV2
 
 * https://stlinkv2-nina-b112.blogspot.com/2019/07/programando-nina-b112-com-st-link-v2-o.html?m=1
+
+### Flashing with the Pi
+
+* http://forum.espruino.com/conversations/335722/
