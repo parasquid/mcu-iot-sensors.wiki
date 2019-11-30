@@ -6,3 +6,7 @@
 ![](https://user-images.githubusercontent.com/185592/69842650-fe5f1b80-129e-11ea-80a0-59dda067ecd3.png)
 
 http://www.ebyte.com/en/product-view-news.aspx?id=243
+
+#### Removing Access Port (Flash) Protection using ST-LinkV2
+
+https://medium.com/@ly.lee/coding-nrf52-with-rust-and-apache-mynewt-on-visual-studio-code-9521bcba6004#1285
