@@ -13,3 +13,4 @@ http://www.ebyte.com/en/product-view-news.aspx?id=243
 #### Removing Access Port (Flash) Protection using ST-LinkV2
 
 https://medium.com/@ly.lee/coding-nrf52-with-rust-and-apache-mynewt-on-visual-studio-code-9521bcba6004#1285
+See also https://github.com/lupyuen/stm32bluepill-mynewt-sensor/blob/nrf52/scripts/nrf52/swd-pi.ocd
