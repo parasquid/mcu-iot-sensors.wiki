@@ -5,6 +5,9 @@
 
 ![](https://user-images.githubusercontent.com/185592/69842650-fe5f1b80-129e-11ea-80a0-59dda067ecd3.png)
 
+(not labeled)
+36	P0.21	Input/Output/RST
+
 http://www.ebyte.com/en/product-view-news.aspx?id=243
 
 #### Removing Access Port (Flash) Protection using ST-LinkV2
