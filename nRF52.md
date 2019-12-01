@@ -8,7 +8,8 @@
 (not labeled)
 36	P0.21	Input/Output/RST
 
-http://www.ebyte.com/en/product-view-news.aspx?id=243
+* http://www.ebyte.com/en/product-view-news.aspx?id=243
+* http://www.ebyte.com/en/downpdf.aspx?id=243 (manual)
 
 #### Removing Access Port (Flash) Protection using ST-LinkV2
 
