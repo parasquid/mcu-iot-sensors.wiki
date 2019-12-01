@@ -41,3 +41,9 @@ https://stm32-base.org/boards/STM32F103C8T6-Blue-Pill
 The board can also be programmed via TinyGo https://tinygo.org/microcontrollers/bluepill/
 
 ![Bluepill pinout](https://user-images.githubusercontent.com/185592/69473769-265c0400-0df3-11ea-8af6-c8b7f2d11a4e.png)
+
+### STM32F411RET6 (ST Nucleo-F411RE)
+
+* http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/LN1847/PF260000
+
+The board can be programmed with Epsruino: http://www.espruino.com/ReferenceNUCLEOF401RE#firmware-updates
