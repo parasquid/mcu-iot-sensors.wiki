@@ -42,6 +42,11 @@ The board can also be programmed via TinyGo https://tinygo.org/microcontrollers/
 
 ![Bluepill pinout](https://user-images.githubusercontent.com/185592/69473769-265c0400-0df3-11ea-8af6-c8b7f2d11a4e.png)
 
+#### ST-Link
+
+* Convert STM32F103c8T6 into a CMSIS-DAP programmer https://github.com/mick909/stm32-dap
+* https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter/
+
 ### STM32F411RET6 (ST Nucleo-F411RE)
 
 * http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/LN1847/PF260000
