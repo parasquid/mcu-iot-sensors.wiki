@@ -47,3 +47,5 @@ The board can also be programmed via TinyGo https://tinygo.org/microcontrollers/
 * http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/LN1847/PF260000
 
 The board can be programmed with Epsruino: http://www.espruino.com/ReferenceNUCLEOF401RE#firmware-updates
+
+See also https://github.com/espruino/Espruino/blob/master/boards/NUCLEOF411RE.py for the pin definitions.
