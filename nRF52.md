@@ -1,6 +1,10 @@
 
 ## nRF52832
 
+Use with Arduino IDE: https://github.com/sandeepmistry/arduino-nRF5
+
+* https://sandeepmistry.github.io/arduino-nRF5/package_nRF5_boards_index.json
+
 ### E73-2G4M04S1B
 
 * Get the [bare module](https://psqd.pw/ebyte-bare) from AliExpress
