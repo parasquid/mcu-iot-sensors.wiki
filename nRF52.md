@@ -9,6 +9,8 @@ Use with Arduino IDE: https://github.com/sandeepmistry/arduino-nRF5
 
 #### Get the [bare module](https://psqd.pw/ebyte-bare) from AliExpress
 
+![](https://user-images.githubusercontent.com/185592/69985818-f640fd80-1576-11ea-8b2b-ec430073cefe.jpg)
+
 ![](https://user-images.githubusercontent.com/185592/69842650-fe5f1b80-129e-11ea-80a0-59dda067ecd3.png)
 
 (not labeled)
@@ -22,7 +24,9 @@ like nRF Connect to see if the board responds.
 
 #### Get the [breakout board](https://psqd.pw/ebyte-breakout) (easier to prototype with) from AliExpress
 
-![](https://user-images.githubusercontent.com/185592/69985818-f640fd80-1576-11ea-8b2b-ec430073cefe.jpg)
+![](https://user-images.githubusercontent.com/185592/69986790-0a85fa00-1579-11ea-9274-b4cc5dd333ae.jpg)
+
+![](https://user-images.githubusercontent.com/185592/69986792-0b1e9080-1579-11ea-89aa-beae607b288f.jpg)
 
 The breakout board advertises itself as **Nordic_UART** and has LEDs three LEDs: one to indicate power, and two user LEDs.
 
