@@ -3,6 +3,9 @@
 
 ### E73-2G4M04S1B
 
+* Get the [bare module](https://psqd.pw/ebyte-bare) from AliExpress
+* Get the [breakout board](https://psqd.pw/ebyte-bare) (easier to prototype with) from AliExpress
+
 ![](https://user-images.githubusercontent.com/185592/69842650-fe5f1b80-129e-11ea-80a0-59dda067ecd3.png)
 
 (not labeled)
