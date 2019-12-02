@@ -14,7 +14,10 @@
 * http://www.ebyte.com/en/product-view-news.aspx?id=243
 * http://www.ebyte.com/en/downpdf.aspx?id=243 (manual)
 
-The breakout board advertises itself as **Nordic_UART** while the bare module advertises itself as **Ebyte_UART**
+The bare module has no LEDs and it is difficult to find out if the board is actually powered. The easiest way to know si to use a BT5.0 enabled phone and scan for bluetooth devices. The bare module advertises itself as **Ebyte_UART** and you can use one of the Nordic nRF tools (you can get them from the playstore or app store)
+like nRF Connect to see if the board responds.
+
+The breakout board advertises itself as **Nordic_UART** and has LEDs three LEDs: one to indicate power, and two user LEDs.
 
 #### Removing Access Port (Flash) Protection using Raspberry Pi
 
