@@ -14,6 +14,8 @@
 * http://www.ebyte.com/en/product-view-news.aspx?id=243
 * http://www.ebyte.com/en/downpdf.aspx?id=243 (manual)
 
+The breakout board advertises itself as **Nordic_UART** while the bare module advertises itself as **Ebyte_UART**
+
 #### Removing Access Port (Flash) Protection using Raspberry Pi
 
 * https://medium.com/@ly.lee/coding-nrf52-with-rust-and-apache-mynewt-on-visual-studio-code-9521bcba6004#1285
