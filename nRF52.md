@@ -7,8 +7,7 @@ Use with Arduino IDE: https://github.com/sandeepmistry/arduino-nRF5
 
 ### E73-2G4M04S1B
 
-* Get the [bare module](https://psqd.pw/ebyte-bare) from AliExpress
-* Get the [breakout board](https://psqd.pw/ebyte-breakout) (easier to prototype with) from AliExpress
+#### Get the [bare module](https://psqd.pw/ebyte-bare) from AliExpress
 
 ![](https://user-images.githubusercontent.com/185592/69842650-fe5f1b80-129e-11ea-80a0-59dda067ecd3.png)
 
@@ -21,14 +20,24 @@ Use with Arduino IDE: https://github.com/sandeepmistry/arduino-nRF5
 The bare module has no LEDs and it is difficult to find out if the board is actually powered. The easiest way to know si to use a BT5.0 enabled phone and scan for bluetooth devices. The bare module advertises itself as **Ebyte_UART** and you can use one of the Nordic nRF tools (you can get them from the playstore or app store)
 like nRF Connect to see if the board responds.
 
+#### Get the [breakout board](https://psqd.pw/ebyte-breakout) (easier to prototype with) from AliExpress
+
+![](https://user-images.githubusercontent.com/185592/69985818-f640fd80-1576-11ea-8b2b-ec430073cefe.jpg)
+
 The breakout board advertises itself as **Nordic_UART** and has LEDs three LEDs: one to indicate power, and two user LEDs.
 
-#### Removing Access Port (Flash) Protection using Raspberry Pi
+Espruino nrf52832DK firmware can be flashed on the breakout. The breakout's two LEDs and two switches are similar to the first two LEDs and switches of the nrf52832DK; hence the firmware maps them correctly to LED1 LED2 BTN1 and BTN2. However note that the silkscreen identifies BTN1 as SW2 and BTN2 as SW1.
+
+### Removing Access Port (Flash) Protection using Raspberry Pi
+
+The modules seem to have their flash access protection enabled; normally you can use `nrfjprog` to recover and erase the flash, but that requires a Segger J-Link which is quite expensive. There are ways to use `openocd` and a Raspberry Pi to debug and remove the the flash access protection, though. 
 
 * https://medium.com/@ly.lee/coding-nrf52-with-rust-and-apache-mynewt-on-visual-studio-code-9521bcba6004#1285
 * See also https://github.com/lupyuen/stm32bluepill-mynewt-sensor/blob/nrf52/scripts/nrf52/swd-pi.ocd
 
 ### Flashing with ST-LinkV2
+
+After the flash access protection has been disabled, an ST-LinkV2 can be used to program the module.
 
 * https://stlinkv2-nina-b112.blogspot.com/2019/07/programando-nina-b112-com-st-link-v2-o.html?m=1
 
