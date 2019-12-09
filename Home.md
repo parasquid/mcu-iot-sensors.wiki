@@ -1,1 +1,1 @@
-Welcome to the iot wiki!
+These are my personal notes on various microcontrollers and sensors. They are not quite as polished as proper articles or tutorials, so please be gentle :)
