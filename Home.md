@@ -1,1 +1,3 @@
 These are my personal notes on various microcontrollers and sensors. They are not quite as polished as proper articles or tutorials, so please be gentle :)
+
+I have also included some affiliate links to buy the same stuff I am making notes on. If you would like to support my work, please use my links :P They won't cost you anything, but they do give a small commission for every purchase that you make using those links. Every little bit helps.
