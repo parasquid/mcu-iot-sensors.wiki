@@ -80,3 +80,7 @@ devices = {
   'NUCLEO_D' : [ 'A3','A2','A10','B3','B5','B4','B10','A8','A9','C7','B6','A7','A6','A5','B9','B8' ],
 };
 ```
+
+### STM32F3Discovery
+
+* http://pulkomandy.tk/_/_Electronique/_Discovering%20the%20STM32F3%20Discovery
