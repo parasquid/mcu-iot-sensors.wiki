@@ -84,3 +84,4 @@ devices = {
 ### STM32F3Discovery
 
 * http://pulkomandy.tk/_/_Electronique/_Discovering%20the%20STM32F3%20Discovery
+* http://www.st.com/stm32f3discovery
