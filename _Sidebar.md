@@ -21,3 +21,4 @@
 * Others
   * [vUSB](https://github.com/parasquid/mcu-iot-sensors/wiki/vUSB)
   * [Circuit Prototyping](https://github.com/parasquid/mcu-iot-sensors/wiki/Circuit-Prototyping)
+  * [JTAG](https://github.com/parasquid/mcu-iot-sensors/wiki/JTAG)
