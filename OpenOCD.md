@@ -1,0 +1,1 @@
+* https://iosoft.blog/2019/01/28/raspberry-pi-openocd/
