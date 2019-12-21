@@ -16,6 +16,8 @@
   * [mRuby](https://github.com/parasquid/mcu-iot-sensors/wiki/mRuby)
   * [Ruby](https://github.com/parasquid/mcu-iot-sensors/wiki/Ruby)
   * [TinyGO](https://github.com/parasquid/mcu-iot-sensors/wiki/TinyGo)
+* Programmers
+  * [OpenOCD](https://github.com/parasquid/mcu-iot-sensors/wiki/OpenOCD)
 * Others
   * [vUSB](https://github.com/parasquid/mcu-iot-sensors/wiki/vUSB)
   * [Circuit Prototyping](https://github.com/parasquid/mcu-iot-sensors/wiki/Circuit-Prototyping)
