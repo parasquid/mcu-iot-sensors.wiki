@@ -4,7 +4,7 @@ https://en.wikipedia.org/wiki/STM32#Part_number_decoding
 
 https://stm32-base.org/boards/STM32F103RET6-Generic-Board
 
-The original Espruino's firmware (see https://www.espruino.com/Original) can be flashed via the USART breakout near the USB connector.
+The original Espruino's firmware (see https://www.espruino.com/Original#advanced-reflashing) can be flashed via the USART breakout near the USB connector.
 
 See also https://github.com/espruino/Espruino/blob/master/boards/ESPRUINOBOARD.py for peripheral connections in case you'd want to replicate them.
 
