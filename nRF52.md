@@ -28,9 +28,24 @@ like nRF Connect to see if the board responds.
 
 ![](https://user-images.githubusercontent.com/185592/69986792-0b1e9080-1579-11ea-89aa-beae607b288f.jpg)
 
+Connections: https://pastebin.com/PTWDBn5T
+
+| NRF52832 | E73-2G4M04S1B |   Connected to  |
+| -------- | ------------- | --------------- |
+|   P0.05  |       21      | CH340G CTS      |
+|   P0.06  |       22      | CH340G RX       |
+|   P0.07  |       23      | CH340G RTS      |
+|   P0.08  |       24      | CH340G TX       |
+|   P0.13  |       29      | SW2 (act. low)  |
+|   P0.14  |       30      | SW1 (act. low)  |
+|   P0.17  |       33      | LED1 (act. low) |
+|   P0.18  |       34      | LED2 (act. low) |
+
 The breakout board advertises itself as **Nordic_UART** and has LEDs three LEDs: one to indicate power, and two user LEDs.
 
 Espruino nrf52832DK firmware can be flashed on the breakout. The breakout's two LEDs and two switches are similar to the first two LEDs and switches of the nrf52832DK; hence the firmware maps them correctly to LED1 LED2 BTN1 and BTN2. However note that the silkscreen identifies BTN1 as SW2 and BTN2 as SW1.
+
+There's also https://github.com/AkosLukacs/espruinostuff/blob/master/boards/E73TRM01.py by @AkosLukacs for a version that's derived from the Espruino MDBT42Q.
 
 ### Removing Access Port (Flash) Protection using Raspberry Pi
 
