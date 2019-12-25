@@ -20,6 +20,27 @@ espruino --listconfigs
 
 This will list all configuration options; the ones above are what I use the most.
 
+# NeoPixel
+
+```
+var led_count = 24;
+var rgb = new Uint8ClampedArray(led_count * 3);
+var pos = 0;
+function getPattern() {
+  pos++;
+  for (var i=0;i<rgb.length;i+=3) {
+    rgb.set(E.HSBtoRGB((i+pos)*0.01,1,0.1,1),i);
+  }
+}
+
+setInterval(function() {
+  getPattern();
+  require("neopixel").write(D15, rgb);
+}, 10);
+```
+
+Performance is much better with BLE disconnected
+
 # ESP32
 https://www.espruino.com/ESP32
 
