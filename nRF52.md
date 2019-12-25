@@ -54,13 +54,6 @@ The modules seem to have their flash access protection enabled; normally you can
 * https://medium.com/@ly.lee/coding-nrf52-with-rust-and-apache-mynewt-on-visual-studio-code-9521bcba6004#1285
 * See also https://github.com/lupyuen/stm32bluepill-mynewt-sensor/blob/nrf52/scripts/nrf52/swd-pi.ocd
 
-```
-halt
-nrf5 mass_erae
-flash write_image espruino_2v04.300_e73trm01.hex
-verify_image espruino_2v04.300_e73trm01.hex
-```
-
 ### Flashing with ST-LinkV2
 
 After the flash access protection has been disabled, an ST-LinkV2 can be used to program the module.
@@ -70,3 +63,12 @@ After the flash access protection has been disabled, an ST-LinkV2 can be used to
 ### Flashing with the Pi
 
 * http://forum.espruino.com/conversations/335722/
+
+OpenOCD flashing:
+
+```
+halt
+nrf5 mass_erae
+flash write_image espruino_2v04.300_e73trm01.hex
+verify_image espruino_2v04.300_e73trm01.hex
+```
