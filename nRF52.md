@@ -45,7 +45,7 @@ The breakout board advertises itself as **Nordic_UART** and has LEDs three LEDs:
 
 Espruino nrf52832DK firmware can be flashed on the breakout. The breakout's two LEDs and two switches are similar to the first two LEDs and switches of the nrf52832DK; hence the firmware maps them correctly to LED1 LED2 BTN1 and BTN2. However note that the silkscreen identifies BTN1 as SW2 and BTN2 as SW1.
 
-There's also https://github.com/AkosLukacs/espruinostuff/blob/master/boards/E73TRM01.py by @AkosLukacs for a version that's derived from the Espruino MDBT42Q.
+There's also https://github.com/parasquid/mcu-iot-sensors/blob/master/espruino-boards/E73TRM01.py derived from @AkosLukacs
 
 ### Removing Access Port (Flash) Protection using Raspberry Pi
 
