@@ -2,7 +2,7 @@ https://en.wikipedia.org/wiki/STM32#Part_number_decoding
 
 ### STM32F103RCT6
 
-https://stm32-base.org/boards/STM32F103RET6-Generic-Board
+* https://stm32-base.org/boards/STM32F103RET6-Generic-Board
 
 The original Espruino's firmware (see https://www.espruino.com/Original#advanced-reflashing) can be flashed via the USART breakout near the USB connector.
 
@@ -32,15 +32,19 @@ devices = {
 
 ### STM32F103C8T6
 
-https://stm32-base.org/boards/STM32F103C8T6-Black-Board
+* https://stm32-base.org/boards/STM32F103C8T6-Black-Board
 
-https://medium.com/swlh/super-blue-pill-like-stm32-blue-pill-but-better-6d341d9347da
+* https://medium.com/swlh/super-blue-pill-like-stm32-blue-pill-but-better-6d341d9347da
 
-https://stm32-base.org/boards/STM32F103C8T6-Blue-Pill
+* https://stm32-base.org/boards/STM32F103C8T6-Blue-Pill
+
+* https://github.com/BLavery/STM32F103-Arduino
 
 The board can also be programmed via TinyGo https://tinygo.org/microcontrollers/bluepill/
 
 ![Bluepill pinout](https://user-images.githubusercontent.com/185592/69473769-265c0400-0df3-11ea-8af6-c8b7f2d11a4e.png)
+
+Note that there are a number of bluepills that have cloned chips and incorrect resistors; it may be an ordeal to source dev boards that are of high quality. I'll put links here when I do find some that I'm comfortable enough to recommend.
 
 #### ST-Link
 
