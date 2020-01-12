@@ -22,3 +22,4 @@
   * [vUSB](https://github.com/parasquid/mcu-iot-sensors/wiki/vUSB)
   * [Circuit Prototyping](https://github.com/parasquid/mcu-iot-sensors/wiki/Circuit-Prototyping)
   * [JTAG](https://github.com/parasquid/mcu-iot-sensors/wiki/JTAG)
+  * [Reverse Polarity Protection](https://github.com/parasquid/mcu-iot-sensors/wiki/Reverse-Polarity-Protection)
