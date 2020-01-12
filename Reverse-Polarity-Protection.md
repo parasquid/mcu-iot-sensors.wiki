@@ -1,0 +1,1 @@
+* http://rs20.mine.nu/w/2013/02/using-mosfets-as-blocking-diodes-reverse-polarity-protection/
