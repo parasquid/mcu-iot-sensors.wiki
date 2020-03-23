@@ -265,3 +265,7 @@ wifi.connect(ssid, {password: password}, () => {
 });
 
 ```
+
+## From a KLJS presentation
+
+https://gist.github.com/parasquid/5c8122da73923fb0acfee6e3f85e9996
