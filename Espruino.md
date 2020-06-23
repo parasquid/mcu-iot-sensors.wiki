@@ -269,3 +269,22 @@ wifi.connect(ssid, {password: password}, () => {
 ## From a KLJS presentation
 
 https://gist.github.com/parasquid/5c8122da73923fb0acfee6e3f85e9996
+
+## Using EspruinoHub for Home Automation with Sonoff and MQTT
+
+```
+// const BTN = 25;
+// const LED1 = 26;
+let pressCount = 0;
+setWatch((e) => {
+  console.log("button pressed!");
+  pressCount++;
+  NRF.setAdvertising({
+    0xFFFF : [pressCount]
+  }, { interval: 10000, connectable: false, scannable: false });
+  digitalWrite(LED1, 1);
+  setTimeout(() => {
+    digitalWrite(LED1, 0);
+  }, 100);
+}, BTN, { repeat: true, edge: 'rising', debounce: 50 });
+```
