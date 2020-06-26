@@ -64,11 +64,34 @@ After the flash access protection has been disabled, an ST-LinkV2 can be used to
 
 * http://forum.espruino.com/conversations/335722/
 
-OpenOCD flashing:
+### OpenOCD flashing (via stlink):
+First get the latest OpenOCD and build it
+```
+sudo apt-get install git autoconf libtool make pkg-config libusb-1.0-0 libusb-1.0-0-dev
+git clone "http://openocd.zylin.com/openocd"
+cd openocd
+./bootstrap
+./configure
+make
+sudo make install
+```
+Then make a file for the configuration (I call mine `ebyte.cfg`):
+```
+#
+# Nordic Semiconductor NRF52 Development Kit (nRF52832)
+#
+source [find interface/stlink-v2.cfg]
 
+transport select hla_swd
+
+source [find target/nrf52.cfg]
+```
+Then `openocd -f ebyte.cfg`
+On another terminal, `telnet localhost 4444`
+When you are dropped in the OpenOCD prompt, you can now reprogram the device:
 ```
 halt
-nrf5 mass_erae
-flash write_image espruino_2v04.300_e73trm01.hex
-verify_image espruino_2v04.300_e73trm01.hex
+nrf5 mass_erase
+program espruino_2v04.300_e73trm01.hex verify
 ```
+Note that the ST-Link cannot remove protection; you'll need to use the raspberry pi for that.
