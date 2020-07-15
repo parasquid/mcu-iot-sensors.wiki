@@ -107,3 +107,9 @@ nrf52.dap apreg 1 0x0c
 ```
 
 `0x0` means protection is enabled and you can't use jtag (to dump memory for example).
+
+To disable protection (and erase the program that's currently installed)
+
+```
+nrf52.dap apreg 1 0x04 0x01
+```
