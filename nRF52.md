@@ -116,5 +116,5 @@ nrf52.dap apreg 1 0x04 0x01
 
 Example programming via OpenOCD:
 ```
-sudo openocd -d2 -f interface/jlink.cfg -c "transport select swd" -f target/nrf52.cfg -c "init; halt; adapter speed 500; nrf5 mass_erase; program /home/tristan/parasquid/Espruino/builds/espruino_2v06.48_mdbt42q.hex; reset; exit"
+sudo openocd -d2 -f interface/jlink.cfg -c "transport select swd" -f target/nrf52.cfg -c "init; halt; nrf5 mass_erase; program /home/tristan/parasquid/Espruino/builds/espruino_2v06.48_mdbt42q.hex; reset; exit"
 ```
