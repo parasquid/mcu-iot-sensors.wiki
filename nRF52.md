@@ -94,4 +94,16 @@ halt
 nrf5 mass_erase
 program espruino_2v04.300_e73trm01.hex verify
 ```
-Note that the ST-Link cannot remove protection; you'll need to use the raspberry pi for that.
+Note that the ST-Link cannot remove protection; you'll need to use the raspberry pi or a jlink for that.
+
+## Access Protection
+
+Also see https://devzone.nordicsemi.com/f/nordic-q-a/17015/how-do-i-disable-control-access-port-protection-on-nrf52-using-openocd
+
+This will check if access protection is enabled:
+
+```
+nrf52.dap apreg 1 0x0c
+```
+
+`0x0` means protection is enabled and you can't use jtag (to dump memory for example).
