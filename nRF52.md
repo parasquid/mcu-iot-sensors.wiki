@@ -118,3 +118,24 @@ Example programming via OpenOCD:
 ```
 sudo openocd -d2 -f interface/jlink.cfg -c "transport select swd" -f target/nrf52.cfg -c "init; halt; nrf5 mass_erase; program /home/tristan/parasquid/Espruino/builds/espruino_2v06.48_mdbt42q.hex; reset; exit"
 ```
+
+# Dumping the flash
+
+See also https://gist.github.com/fanoush/06eee6344a2e59f7b12707b25d87edda
+
+```
+sudo openocd -d2 -f interface/jlink.cfg -c "transport select swd" -f target/nrf52.cfg -c "init; halt;"
+```
+
+```
+> flash banks
+#0 : nrf52.flash (nrf5) at 0x00000000, size 0x00000000, buswidth 1, chipwidth 1
+#1 : nrf52.uicr (nrf5) at 0x10001000, size 0x00000000, buswidth 1, chipwidth 1
+
+> flash read_bank 0 flash-bank0.bin
+nRF52832-QFAA(build code: E1) 512kB Flash, 64kB RAM
+wrote 524288 bytes to file flash-bank0.bin from flash bank 0 at offset 0x00000000 in 17.059698s (30.012 KiB/s)
+
+> flash read_bank 1 flash-bank1.bin
+wrote 4096 bytes to file flash-bank1.bin from flash bank 1 at offset 0x00000000 in 0.139697s (28.633 KiB/s)
+```
