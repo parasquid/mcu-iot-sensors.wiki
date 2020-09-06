@@ -130,6 +130,8 @@ Failed to check chip's write protection
 
 you can use `flash erase_check 0` to check if the flash has indeed been erased
 
+More debug info here as well https://github.com/netik/dc27_badge/blob/master/hardware/programming/debug.txt
+
 # Dumping the flash
 
 See also https://gist.github.com/fanoush/06eee6344a2e59f7b12707b25d87edda
