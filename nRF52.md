@@ -119,7 +119,7 @@ Example programming via OpenOCD:
 sudo openocd -d2 -f interface/jlink.cfg -c "transport select swd" -f target/nrf52.cfg -c "init; halt; nrf5 mass_erase; program /home/tristan/parasquid/Espruino/builds/espruino_2v06.48_mdbt42q.hex; reset; exit"
 ```
 
-For the nrf52840 see http://openocd.zylin.com/#/c/5522/
+For the nrf52840 module: https://psqd.pw/ebyte-nrf52840 see http://openocd.zylin.com/#/c/5522/
 
 So after `nrf5 mass_erase` which will then show a bogus error message
 
