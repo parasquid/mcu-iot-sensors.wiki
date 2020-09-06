@@ -119,6 +119,17 @@ Example programming via OpenOCD:
 sudo openocd -d2 -f interface/jlink.cfg -c "transport select swd" -f target/nrf52.cfg -c "init; halt; nrf5 mass_erase; program /home/tristan/parasquid/Espruino/builds/espruino_2v06.48_mdbt42q.hex; reset; exit"
 ```
 
+For the nrf52840 see http://openocd.zylin.com/#/c/5522/
+
+So after `nrf5 mass_erase` which will then show a bogus error message
+
+```
+Flash protection of this nRF device is not supported
+Failed to check chip's write protection 
+```
+
+you can use `flash erase_check 0` to check if the flash has indeed been erased
+
 # Dumping the flash
 
 See also https://gist.github.com/fanoush/06eee6344a2e59f7b12707b25d87edda
